@@ -27,7 +27,7 @@
   "id": "surrender",
   "s": 18.65,
   "e": 21.25,
-  "bed": "room"
+  "bed": "street"
  },
  {
   "id": "leaflets",
@@ -39,7 +39,7 @@
   "id": "letters",
   "s": 28.62,
   "e": 32.55,
-  "bed": "jungle"
+  "bed": "fire"
  },
  {
   "id": "years",
@@ -50,6 +50,12 @@
  {
   "id": "alone",
   "s": 38.8,
+  "e": 41.3,
+  "bed": "storm"
+ },
+ {
+  "id": "village",
+  "s": 41.3,
   "e": 44.75,
   "bed": "night"
  },
@@ -63,7 +69,7 @@
   "id": "refuse",
   "s": 52.8,
   "e": 59.0,
-  "bed": "jungle"
+  "bed": "fire"
  },
  {
   "id": "commander",
@@ -81,7 +87,7 @@
   "id": "waiting",
   "s": 67.95,
   "e": 71.6,
-  "bed": "jungle"
+  "bed": "sea"
  },
  {
   "id": "books",

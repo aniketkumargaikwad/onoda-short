@@ -1,43 +1,404 @@
 [
- {"t": 4.72, "fx": "rustle", "why": "ferns rustle around Onoda"},
- {"t": 6.60, "fx": "pop", "why": "name board pops in"},
- {"t": 7.85, "fx": "scribble", "why": "second line appears on board", "gain": 0.7},
- {"t": 8.78, "fx": "swish", "why": "salute"},
- {"t": 9.48, "fx": "whoosh", "why": "cut to map"},
- {"t": 9.88, "fx": "pop", "why": "PHILIPPINES label"},
- {"t": 11.78, "fx": "pop", "why": "LUBANG pin"},
- {"t": 13.25, "fx": "paper", "why": "commander raises orders"},
- {"t": 14.50, "fx": "scribble", "why": "line 1 appears"},
- {"t": 15.90, "fx": "scribble", "why": "line 2 appears"},
- {"t": 18.53, "fx": "whoosh", "why": "cut to newspaper"},
- {"t": 19.56, "fx": "slap", "why": "newspaper lands"},
- {"t": 21.13, "fx": "whoosh", "why": "cut to leaflets"},
- {"t": 21.30, "fx": "plane", "why": "plane crosses the sky"},
- {"t": 21.90, "fx": "flutter", "why": "leaflets start falling"},
- {"t": 23.20, "fx": "paper", "why": "Onoda catches leaflet"},
- {"t": 27.75, "fx": "crumple", "why": "crumples leaflet"},
- {"t": 28.75, "fx": "flutter", "why": "letters and photos fall"},
- {"t": 30.45, "fx": "paper", "why": "catches photo"},
- {"t": 31.78, "fx": "stamp", "why": "FAKE stamp"},
- {"t": 32.60, "fx": "scribble", "why": "tally marks fill"},
- {"t": 35.38, "fx": "swish", "why": "comrade throws hands up", "gain": 0.8},
- {"t": 35.75, "fx": "steps", "why": "comrade walks off"},
- {"t": 37.20, "fx": "thud", "why": "comrade 2 hits the ground"},
- {"t": 38.25, "fx": "thud", "why": "comrade 3 hits the ground"},
- {"t": 38.68, "fx": "whoosh", "why": "cut to night"},
- {"t": 43.00, "fx": "dong", "why": "first village light goes out", "gain": 0.9},
- {"t": 47.55, "fx": "pop", "why": "NORIO SUZUKI board"},
- {"t": 50.39, "fx": "scribble", "why": "1. ONODA written"},
- {"t": 51.24, "fx": "pop", "why": "panda thought cloud"},
- {"t": 52.18, "fx": "pop", "why": "yeti thought cloud"},
- {"t": 52.85, "fx": "rustle", "why": "Onoda steps out of the bush"},
- {"t": 53.36, "fx": "hop", "why": "Suzuki jumps"},
- {"t": 58.88, "fx": "whoosh", "why": "cut to commander"},
- {"t": 63.41, "fx": "stamp", "why": "MISSION OVER stamp"},
- {"t": 65.90, "fx": "clack", "why": "rifle handed over"},
- {"t": 67.26, "fx": "sparkle", "why": "rifle still shines"},
- {"t": 69.66, "fx": "scribble", "why": "29 tally marks"},
- {"t": 71.48, "fx": "whoosh", "why": "cut to bookshop"},
- {"t": 72.38, "fx": "pop", "why": "BOOKS sign"},
- {"t": 72.90, "fx": "pageflip", "why": "page turns"}
+{
+"t": 3.8,
+"fx": "swish",
+"gain": 0.6,
+"why": "coconut drops"
+},
+{
+"t": 4.36,
+"fx": "coconut",
+"gain": 1,
+"why": "coconut hits the ground"
+},
+{
+"t": 4.42,
+"fx": "cloth",
+"gain": 0.7,
+"why": "he swings the rifle round"
+},
+{
+"t": 6.93,
+"fx": "thud",
+"gain": 0.9,
+"why": "lands on the crate"
+},
+{
+"t": 8.78,
+"fx": "swish",
+"gain": 0.9,
+"why": "salute"
+},
+{
+"t": 9.12,
+"fx": "thud",
+"gain": 0.7,
+"why": "soldier drops the box"
+},
+{
+"t": 9.48,
+"fx": "whoosh",
+"gain": 1,
+"why": "cut to sea"
+},
+{
+"t": 10.35,
+"fx": "splash",
+"gain": 0.8,
+"why": "flying fish"
+},
+{
+"t": 11.15,
+"fx": "splash",
+"gain": 0.7,
+"why": "fish lands"
+},
+{
+"t": 11.78,
+"fx": "pop",
+"gain": 1,
+"why": "LUBANG sign"
+},
+{
+"t": 13.25,
+"fx": "paper",
+"gain": 1,
+"why": "orders raised"
+},
+{
+"t": 14.5,
+"fx": "scribble",
+"gain": 0.9,
+"why": "rule 1"
+},
+{
+"t": 15.9,
+"fx": "cloth",
+"gain": 1.1,
+"why": "shout blows the cap up"
+},
+{
+"t": 17.0,
+"fx": "whoosh",
+"gain": 0.8,
+"why": "cut to the boat"
+},
+{
+"t": 17.35,
+"fx": "oars",
+"gain": 0.8,
+"why": "rowing off"
+},
+{
+"t": 18.53,
+"fx": "whoosh",
+"gain": 1,
+"why": "cut to street"
+},
+{
+"t": 19.56,
+"fx": "slap",
+"gain": 1,
+"why": "newspaper hits the lens"
+},
+{
+"t": 20.0,
+"fx": "cheer",
+"gain": 0.8,
+"why": "people react"
+},
+{
+"t": 21.3,
+"fx": "plane",
+"gain": 1.1,
+"why": "plane passes"
+},
+{
+"t": 21.95,
+"fx": "flutter",
+"gain": 0.8,
+"why": "leaflets"
+},
+{
+"t": 23.2,
+"fx": "paper",
+"gain": 1,
+"why": "catches it"
+},
+{
+"t": 27.74,
+"fx": "crumple",
+"gain": 1,
+"why": "crumples"
+},
+{
+"t": 28.0,
+"fx": "swish",
+"gain": 0.8,
+"why": "throws"
+},
+{
+"t": 28.19,
+"fx": "coconut",
+"gain": 0.5,
+"why": "ball hits the tree"
+},
+{
+"t": 28.36,
+"fx": "pop",
+"gain": 1,
+"why": "ball bounces off his cap"
+},
+{
+"t": 28.9,
+"fx": "flutter",
+"gain": 0.7,
+"why": "letters fall"
+},
+{
+"t": 29.95,
+"fx": "paper",
+"gain": 0.9,
+"why": "catches the photo"
+},
+{
+"t": 31.77,
+"fx": "swish",
+"gain": 0.9,
+"why": "throws the photo"
+},
+{
+"t": 32.02,
+"fx": "flare",
+"gain": 1.1,
+"why": "fire flares"
+},
+{
+"t": 32.62,
+"fx": "scribble",
+"gain": 0.8,
+"why": "tally marks"
+},
+{
+"t": 35.4,
+"fx": "cloth",
+"gain": 0.8,
+"why": "white flag"
+},
+{
+"t": 35.85,
+"fx": "steps",
+"gain": 0.8,
+"why": "walks away"
+},
+{
+"t": 36.88,
+"fx": "crack",
+"gain": 1.25,
+"why": "shot in the trees"
+},
+{
+"t": 37.2,
+"fx": "thud",
+"gain": 0.8,
+"why": "falls"
+},
+{
+"t": 37.95,
+"fx": "crack",
+"gain": 1.25,
+"why": "second shot"
+},
+{
+"t": 38.25,
+"fx": "thud",
+"gain": 0.8,
+"why": "falls"
+},
+{
+"t": 39.02,
+"fx": "thunder",
+"gain": 1.2,
+"why": "lightning"
+},
+{
+"t": 40.64,
+"fx": "thunder",
+"gain": 1.0,
+"why": "lightning"
+},
+{
+"t": 42.95,
+"fx": "dong",
+"gain": 1.0,
+"why": "lamps go out"
+},
+{
+"t": 44.95,
+"fx": "bugs",
+"gain": 0.6,
+"why": "mosquitoes"
+},
+{
+"t": 45.63,
+"fx": "slap",
+"gain": 0.8,
+"why": "slaps his cheek"
+},
+{
+"t": 46.62,
+"fx": "swish",
+"gain": 0.8,
+"why": "trips"
+},
+{
+"t": 46.98,
+"fx": "thud",
+"gain": 1.1,
+"why": "face-plant"
+},
+{
+"t": 47.36,
+"fx": "boing",
+"gain": 0.8,
+"why": "springs up"
+},
+{
+"t": 48.65,
+"fx": "paper",
+"gain": 0.9,
+"why": "list out"
+},
+{
+"t": 50.39,
+"fx": "scribble",
+"gain": 0.9,
+"why": "ONODA"
+},
+{
+"t": 51.22,
+"fx": "pop",
+"gain": 1,
+"why": "panda"
+},
+{
+"t": 52.16,
+"fx": "pop",
+"gain": 1.1,
+"why": "yeti"
+},
+{
+"t": 52.86,
+"fx": "rustle",
+"gain": 1.2,
+"why": "bursts out of the bush"
+},
+{
+"t": 53.2,
+"fx": "thud",
+"gain": 0.8,
+"why": "lands"
+},
+{
+"t": 53.93,
+"fx": "shutter",
+"gain": 1.1,
+"why": "selfie"
+},
+{
+"t": 58.22,
+"fx": "thud",
+"gain": 1.1,
+"why": "stomps"
+},
+{
+"t": 58.88,
+"fx": "whoosh",
+"gain": 1,
+"why": "cut"
+},
+{
+"t": 59.3,
+"fx": "steps",
+"gain": 0.7,
+"why": "major puffs along"
+},
+{
+"t": 62.12,
+"fx": "paper",
+"gain": 1,
+"why": "order"
+},
+{
+"t": 63.41,
+"fx": "stamp",
+"gain": 1.2,
+"why": "MISSION OVER"
+},
+{
+"t": 63.82,
+"fx": "cloth",
+"gain": 0.7,
+"why": "salute"
+},
+{
+"t": 65.72,
+"fx": "clack",
+"gain": 1,
+"why": "rifle handed over"
+},
+{
+"t": 66.22,
+"fx": "clack",
+"gain": 0.7,
+"why": "bolt"
+},
+{
+"t": 67.28,
+"fx": "crack",
+"gain": 1.7,
+"why": "it still fires"
+},
+{
+"t": 67.4,
+"fx": "birds",
+"gain": 0.9,
+"why": "birds scatter"
+},
+{
+"t": 67.62,
+"fx": "coconut",
+"gain": 1.2,
+"why": "coconut on his hat"
+},
+{
+"t": 67.76,
+"fx": "coconut",
+"gain": 0.8,
+"why": "another lands"
+},
+{
+"t": 69.6,
+"fx": "pop",
+"gain": 0.9,
+"why": "29 years sign"
+},
+{
+"t": 71.48,
+"fx": "whoosh",
+"gain": 1,
+"why": "cut to shop"
+},
+{
+"t": 71.75,
+"fx": "bell",
+"gain": 0.6,
+"why": "shop bell"
+},
+{
+"t": 72.86,
+"fx": "pageflip",
+"gain": 1,
+"why": "page"
+}
 ]

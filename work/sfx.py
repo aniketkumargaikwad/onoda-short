@@ -215,7 +215,46 @@ def crumple(d=0.55):
     return fade(x * env(n, 0.02, 0.3))
 
 
-FX = dict(whoosh=whoosh, swish=swish, pop=pop, rustle=rustle, paper=paper, flutter=flutter, scribble=scribble, slap=slap,
+def crack(d=0.9):  # rifle shot with a jungle tail
+    t = t_(d); x = noise(d) * env(len(t), 0.0004, 0.022) * 1.6 + lp(noise(d), 500) * env(len(t), 0.001, 0.09) * 2.4
+    x += np.sin(2 * np.pi * (120 - 60 * t) * t) * env(len(t), 0.001, 0.07) * 1.2
+    for k, g in [(0.11, 0.3), (0.23, 0.18), (0.37, 0.1)]:
+        a = int(k * SR); e = bp(noise(d - k), 300, 1800) * env(int((d - k) * SR), 0.012, 0.1); x[a:a + len(e)] += e[: len(x) - a] * g
+    return fade(x, 0.0002, 0.1)
+def coconut(d=0.35):
+    t = t_(d); x = sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t / q) for f, a, q in [(410, 1, 0.045), (690, 0.6, 0.03), (1130, 0.3, 0.018)]); return fade(x + lp(noise(d), 900) * env(len(t), 0.001, 0.02) * 0.6, 0.0005)
+def splash_(d=0.8):
+    t = t_(d); return fade(bp(noise(d), 500, 6000) * np.minimum(1, t / 0.02) * np.exp(-t / 0.2) + lp(noise(d), 500) * np.exp(-t / 0.08) * 0.7)
+def thunder(d=2.4):
+    t = t_(d); r = np.abs(lp(noise(d), 7)) * 9; return fade(lp(noise(d), 190) * (0.4 + r) * np.minimum(1, t / 0.05) * np.exp(-t / 0.75) + bp(noise(d), 200, 1400) * env(len(t), 0.004, 0.09) * 0.5, 0.004, 0.4)
+def flare(d=0.9):  # fire whoomph + crackle
+    t = t_(d); x = lp(noise(d), 700) * np.sin(np.pi * np.clip(t / d, 0, 1)) ** 0.7 * np.exp(-t / 0.35) * 1.6; return fade(x + crumple(d)[: len(t)] * 0.5)
+def shutter(d=0.24):
+    x = np.zeros(int(d * SR));
+    for k, g in [(0, 1), (0.075, 0.7)]:
+        a = int(k * SR); e = hp(noise(0.03), 1800) * env(int(0.03 * SR), 0.0005, 0.006); x[a:a + len(e)] += e * g
+    return fade(x, 0.0005)
+def cloth(d=0.4):
+    t = t_(d); return fade(bp(noise(d), 350, 2600) * (0.4 + np.abs(np.sin(2 * np.pi * 11 * t))) * np.sin(np.pi * t / d) ** 1.4)
+def boing(d=0.5):
+    t = t_(d); f = 210 + 130 * np.exp(-t / 0.12) * np.cos(2 * np.pi * 13 * t); return fade(np.sin(2 * np.pi * np.cumsum(f) / SR) * env(len(t), 0.004, 0.16))
+def bugs(d=0.8):
+    t = t_(d); f = 620 + 60 * np.sin(2 * np.pi * 5 * t) + 25 * np.sin(2 * np.pi * 23 * t); q = 2 * np.pi * np.cumsum(f) / SR; return fade((np.sin(q) + 0.5 * np.sin(2 * q) + 0.3 * np.sin(3 * q)) * np.sin(np.pi * t / d) * 0.6)
+def cheer(d=1.1):  # small street murmur: many breathy formants, no words
+    t = t_(d); x = np.zeros(len(t))
+    for i in range(14):
+        f0 = rs.uniform(120, 290) * (1 + 0.1 * np.sin(2 * np.pi * rs.uniform(2, 5) * t + i)); q = 2 * np.pi * np.cumsum(f0) / SR; x += bp(2 * ((q / (2 * np.pi)) % 1) - 1, rs.uniform(450, 700), rs.uniform(900, 1700)) * np.exp(-((t - rs.uniform(0.2, 0.7)) / 0.3) ** 2)
+    return fade(x, 0.05, 0.2)
+def birds(d=1.2):  # startled flock: wing beats
+    t = t_(d); x = np.zeros(len(t))
+    for i in range(7): x += bp(noise(d), 700, 3200) * np.maximum(0, np.sin(2 * np.pi * rs.uniform(9, 14) * t + i)) ** 3 * np.exp(-((t - rs.uniform(0.15, 0.6)) / 0.35) ** 2)
+    return fade(x, 0.02, 0.2)
+def bell_(d=1.3):
+    t = t_(d); return fade(sum(a * np.sin(2 * np.pi * f * t) * np.exp(-t / q) for f, a, q in [(1568, 1, 0.4), (3140, 0.4, 0.22), (4720, 0.18, 0.12)]) * np.minimum(1, t / 0.002), 0.001, 0.2)
+def oars(d=0.6):
+    t = t_(d); return fade(splash_(d) * 0.5 + bp(noise(d), 180, 700) * np.sin(np.pi * t / d) ** 2)
+
+FX = dict(crack=crack, coconut=coconut, splash=splash_, thunder=thunder, flare=flare, shutter=shutter, cloth=cloth, boing=boing, bugs=bugs, cheer=cheer, birds=birds, bell=bell_, oars=oars, whoosh=whoosh, swish=swish, pop=pop, rustle=rustle, paper=paper, flutter=flutter, scribble=scribble, slap=slap,
           stamp=stamp, thud=thud, dong=dong, plane=plane, steps=steps, hop=hop, clack=clack, sparkle=sparkle,
           pageflip=pageflip, crumple=crumple)
 
@@ -265,7 +304,26 @@ def bed_shop(d):
     return lp(noise(d), 350) * 0.35
 
 
-BEDS = dict(jungle=bed_jungle, sea=bed_sea, room=bed_room, night=bed_night, shop=bed_shop)
+def bed_fire(d):
+    x = bed_jungle(d) * 0.35 + lp(noise(d), 260) * 0.5
+    for _ in range(int(d * 13)):
+        a = int(rs.uniform(0, d - 0.03) * SR); n = int(rs.uniform(0.002, 0.012) * SR); x[a:a + n] += hp(noise(n / SR + 0.001)[:n], 1500) * rs.uniform(0.5, 2.2) * np.linspace(1, 0, n)
+    cr = np.sin(2 * np.pi * 4100 * t_(d)) * (np.sin(2 * np.pi * 27 * t_(d)) > 0.4) * (np.sin(2 * np.pi * 1.1 * t_(d)) > 0) * 0.07
+    return x + cr[: len(x)]
+def bed_storm(d):
+    t = t_(d); return bp(noise(d), 900, 9000) * (0.8 + 0.2 * np.sin(2 * np.pi * 0.7 * t)) * 0.55 + lp(noise(d), 240) * 0.9
+def bed_street(d):
+    t = t_(d); x = lp(noise(d), 420) * 0.6
+    for k in np.arange(0.1, d, 0.42):
+        a = int(k * SR); e = bp(noise(0.06), 600, 1800) * env(int(0.06 * SR), 0.001, 0.012); x[a:a + len(e)] += (e * 0.9)[: max(0, len(x) - a)]
+    return x
+def bed_clock(d):
+    x = bed_shop(d)
+    for k in np.arange(0.2, d, 0.5):
+        a = int(k * SR); e = bp(noise(0.03), 1800, 5200) * env(int(0.03 * SR), 0.0005, 0.005); x[a:a + len(e)] += (e * 1.4)[: max(0, len(x) - a)]
+    return x
+
+BEDS = dict(fire=bed_fire, storm=bed_storm, street=bed_street, jungle=bed_jungle, sea=bed_sea, room=bed_room, night=bed_night, shop=bed_clock)
 
 
 def active_rms(x, thr_db=-40):
