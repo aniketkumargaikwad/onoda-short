@@ -65,7 +65,7 @@ const fieldCap = (col: string, o: {star?: boolean; leaves?: boolean; worn?: bool
   if (o.leaves) { leaf(x, -w * 0.42, top + 2, -2.2, 27, '#5f7a35'); leaf(x, -w * 0.34, top - 8, -1.75, 30, '#7c8f3c'); leaf(x, w * 0.37, top - 8, -1.1, 28, '#66803a'); leaf(x, w * 0.44, top + 1, -0.6, 25, '#8a8a3a'); leaf(x, w * 0.02, top - 21, -1.45, 20, '#73893b'); }
 };
 const flaps = (col: string): HeadLayer => (x, h, _p, t) => {
-  const top = -h.h * 0.5; [-0.42, -0.16, 0.16, 0.42].forEach((q, i) => { const s = Math.sin(t * 2.6 + i) * 2.4 - h.turn * 5, X = q * h.w - h.turn * 8; panel(x, [[X - 11, top + 12], [X + 11, top + 12], [X + 12 + s, h.h * 0.33], [X + s, h.h * 0.37], [X - 12 + s, h.h * 0.33]], shade(col, -0.1), {fabric: 'canvas'}, 3.6); });
+  const top = -h.h * 0.5; (h.back ? [-0.4, -0.2, 0, 0.2, 0.4] : [-0.42, -0.16, 0.16, 0.42]).forEach((q, i) => { const s = Math.sin(t * 2.6 + i) * 2.4 - h.turn * 5, X = q * h.w - h.turn * 8; panel(x, [[X - 11, top + 12], [X + 11, top + 12], [X + 12 + s, h.h * (h.back ? 0.5 : 0.33)], [X + s, h.h * (h.back ? 0.55 : 0.37)], [X - 12 + s, h.h * (h.back ? 0.5 : 0.33)]], shade(col, -0.1), {fabric: 'canvas'}, 3.6); });
 };
 const wideBrim = (o: {brim: string; crown: string; fab: any; band?: string; w?: number; ch?: number; point?: boolean; badge?: boolean; droop?: number; leaves?: boolean}) => {
   const bw = o.w ?? 0.86, ch = o.ch ?? 34, dr = o.droop ?? 5;
