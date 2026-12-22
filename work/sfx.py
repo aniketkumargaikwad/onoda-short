@@ -254,7 +254,35 @@ def bell_(d=1.3):
 def oars(d=0.6):
     t = t_(d); return fade(splash_(d) * 0.5 + bp(noise(d), 180, 700) * np.sin(np.pi * t / d) ** 2)
 
-FX = dict(crack=crack, coconut=coconut, splash=splash_, thunder=thunder, flare=flare, shutter=shutter, cloth=cloth, boing=boing, bugs=bugs, cheer=cheer, birds=birds, bell=bell_, oars=oars, whoosh=whoosh, swish=swish, pop=pop, rustle=rustle, paper=paper, flutter=flutter, scribble=scribble, slap=slap,
+def boom(d=1.5):  # shell burst: crack, chest-deep thump, falling earth
+    t = t_(d); x = np.sin(2 * np.pi * np.cumsum(38 + 70 * np.exp(-t / 0.07)) / SR) * np.exp(-t / 0.3) * 1.5 + lp(noise(d), 260) * np.exp(-t / 0.35) * 2.2 + bp(noise(d), 300, 3000) * env(len(t), 0.0008, 0.06) * 1.3
+    x += hp(noise(d), 1400) * np.abs(lp(noise(d), 22)) * 5 * np.exp(-((t - 0.55) / 0.3) ** 2) * 0.35
+    return fade(np.tanh(x * 1.3), 0.0004, 0.25)
+def ricochet(d=0.32):
+    t = t_(d); f = 3400 * np.exp(-t / 0.35) + 60 * np.sin(2 * np.pi * 38 * t); return fade((np.sin(2 * np.pi * np.cumsum(f) / SR) * 0.7 + bp(noise(d), 2500, 8000) * 0.4) * np.sin(np.pi * t / d) ** 0.7 * np.exp(-t / 0.16))
+def roar(d=1.25):  # crowd of men charging, wordless
+    t = t_(d); x = np.zeros(len(t))
+    for i in range(16):
+        f0 = rs.uniform(120, 235) * (1 + 0.12 * np.minimum(1, t / 0.3) + 0.02 * np.sin(2 * np.pi * rs.uniform(4, 8) * t + i)); q = np.cumsum(f0) / SR + rs.uniform(); x += bp(2 * (q % 1) - 1, rs.uniform(500, 750), rs.uniform(1100, 1900)) * rs.uniform(0.6, 1)
+    return fade((x + bp(noise(d), 700, 2600) * 1.4) * np.minimum(1, t / 0.05) * np.minimum(1, (d - t) / 0.12), 0.01, 0.1)
+def corkpop(d=0.3):
+    t = t_(d); return fade(np.sin(2 * np.pi * np.cumsum(260 + 900 * np.exp(-t / 0.02)) / SR) * env(len(t), 0.0008, 0.05) * 1.4 + bp(noise(d), 600, 3500) * env(len(t), 0.0008, 0.02), 0.0004)
+def ratchet(d=1.36):  # the year wheels spinning, slowing to a stop
+    x = np.zeros(int(d * SR)); k = 0.0
+    for i in range(29):
+        a = int(k * SR); e = (bp(noise(0.03), 1200, 5200) + 0.8 * np.sin(2 * np.pi * (820 + 14 * i) * t_(0.03))) * env(int(0.03 * SR), 0.0006, 0.007)
+        if a + len(e) < len(x): x[a:a + len(e)] += e
+        k += d / 29.6
+    return fade(x)
+def skid(d=0.42):
+    t = t_(d); return fade(bp(noise(d), 500, 2600) * (0.6 + 0.4 * np.abs(np.sin(2 * np.pi * 31 * t))) * np.minimum(1, t / 0.02) * np.exp(-t / 0.15))
+def chirp(d=0.5):
+    t = t_(d); x = np.zeros(len(t))
+    for k in (0.0, 0.14, 0.24):
+        u = t - k; m = (u >= 0) & (u < 0.085); f = 3300 + 1500 * np.sin(np.pi * np.clip(u / 0.085, 0, 1)); x += np.where(m, np.sin(2 * np.pi * f * u) * np.sin(np.pi * np.clip(u / 0.085, 0, 1)), 0)
+    return fade(x)
+
+FX = dict(boom=boom, ricochet=ricochet, roar=roar, corkpop=corkpop, ratchet=ratchet, skid=skid, chirp=chirp, crack=crack, coconut=coconut, splash=splash_, thunder=thunder, flare=flare, shutter=shutter, cloth=cloth, boing=boing, bugs=bugs, cheer=cheer, birds=birds, bell=bell_, oars=oars, whoosh=whoosh, swish=swish, pop=pop, rustle=rustle, paper=paper, flutter=flutter, scribble=scribble, slap=slap,
           stamp=stamp, thud=thud, dong=dong, plane=plane, steps=steps, hop=hop, clack=clack, sparkle=sparkle,
           pageflip=pageflip, crumple=crumple)
 
@@ -323,7 +351,10 @@ def bed_clock(d):
         a = int(k * SR); e = bp(noise(0.03), 1800, 5200) * env(int(0.03 * SR), 0.0005, 0.005); x[a:a + len(e)] += (e * 1.4)[: max(0, len(x) - a)]
     return x
 
-BEDS = dict(fire=bed_fire, storm=bed_storm, street=bed_street, jungle=bed_jungle, sea=bed_sea, room=bed_room, night=bed_night, shop=bed_clock)
+def bed_war(d):  # distant guns that die away when the flag drops, then open air
+    t = t_(d); k = 1 / (1 + np.exp((t - 1.36) / 0.035)); return (lp(noise(d), 150) * 2.0 + bp(noise(d), 200, 900) * 0.5) * (0.35 + 0.65 * np.abs(lp(noise(d), 9)) * 9) * k + bed_jungle(d) * 0.45 * (1 - k)
+
+BEDS = dict(war=bed_war, fire=bed_fire, storm=bed_storm, street=bed_street, jungle=bed_jungle, sea=bed_sea, room=bed_room, night=bed_night, shop=bed_clock)
 
 
 def active_rms(x, thr_db=-40):
@@ -362,7 +393,7 @@ def main():
         a = int(c["s"] * SR)
         b = min(N, int(c["e"] * SR) + xf)
         seg = BEDS[c["bed"]]((b - a) / SR + 0.01)[: b - a]
-        seg = seg / (np.sqrt(np.mean(seg ** 2)) + 1e-9) * vr * 10 ** (-14 / 20)
+        seg = seg / (np.sqrt(np.mean(seg ** 2)) + 1e-9) * vr * 10 ** ((-18 if c['bed'] == 'war' else -14) / 20)
         if a > 0:
             seg[:xf] *= np.linspace(0, 1, xf)
         if b < N:

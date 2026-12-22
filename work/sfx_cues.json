@@ -1,21 +1,129 @@
 [
 {
-"t": 3.8,
-"fx": "swish",
+"t": 0.0,
+"fx": "boom",
+"gain": 0.8,
+"why": "shell burst"
+},
+{
+"t": 0.02,
+"fx": "roar",
+"gain": 0.42,
+"why": "the charge"
+},
+{
+"t": 0.12,
+"fx": "ricochet",
+"gain": 0.3,
+"why": "tracers"
+},
+{
+"t": 0.3,
+"fx": "boom",
 "gain": 0.6,
-"why": "coconut drops"
+"why": "tank shot lands"
 },
 {
-"t": 4.36,
-"fx": "coconut",
-"gain": 1,
-"why": "coconut hits the ground"
+"t": 0.52,
+"fx": "ricochet",
+"gain": 0.3,
+"why": "tracers"
 },
 {
-"t": 4.42,
+"t": 0.66,
+"fx": "boom",
+"gain": 0.65,
+"why": "burst"
+},
+{
+"t": 0.95,
+"fx": "boom",
+"gain": 0.6,
+"why": "big burst behind"
+},
+{
+"t": 1.32,
+"fx": "corkpop",
+"gain": 1.15,
+"why": "the gun fires a flag"
+},
+{
+"t": 1.42,
 "fx": "cloth",
 "gain": 0.7,
-"why": "he swings the rifle round"
+"why": "banner drops"
+},
+{
+"t": 1.74,
+"fx": "cheer",
+"gain": 0.75,
+"why": "both sides cheer"
+},
+{
+"t": 1.88,
+"fx": "swish",
+"gain": 0.6,
+"why": "helmets thrown"
+},
+{
+"t": 2.08,
+"fx": "cheer",
+"gain": 1.0,
+"why": "cheer swells in the pause"
+},
+{
+"t": 2.46,
+"fx": "whoosh",
+"gain": 0.9,
+"why": "cut to jungle"
+},
+{
+"t": 2.61,
+"fx": "rustle",
+"gain": 1.0,
+"why": "bursts from the bush"
+},
+{
+"t": 2.8,
+"fx": "crack",
+"gain": 0.9,
+"why": "shot"
+},
+{
+"t": 3.1,
+"fx": "crack",
+"gain": 0.75,
+"why": "shot"
+},
+{
+"t": 3.42,
+"fx": "ratchet",
+"gain": 0.95,
+"why": "years spin"
+},
+{
+"t": 4.86,
+"fx": "skid",
+"gain": 1.1,
+"why": "skids to a stop"
+},
+{
+"t": 5.12,
+"fx": "crack",
+"gain": 1.4,
+"why": "shoots at nobody"
+},
+{
+"t": 5.34,
+"fx": "flutter",
+"gain": 0.35,
+"why": "bird flies in"
+},
+{
+"t": 5.64,
+"fx": "chirp",
+"gain": 0.8,
+"why": "bird sings"
 },
 {
 "t": 6.93,

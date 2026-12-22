@@ -3,9 +3,10 @@
 export const FPS = 30;
 export const DURATION = 74.2;
 
-export type Cut = {id: string; s: number; e: number; bed: 'jungle' | 'sea' | 'street' | 'night' | 'shop' | 'fire' | 'storm'};
+export type Cut = {id: string; s: number; e: number; bed: 'war' | 'jungle' | 'sea' | 'street' | 'night' | 'shop' | 'fire' | 'storm'};
 export const CUTS: Cut[] = [
-  {id: 'hook', s: 0, e: 6.05, bed: 'jungle'},
+  {id: 'war', s: 0, e: 2.58, bed: 'war'},
+  {id: 'hook', s: 2.58, e: 6.05, bed: 'jungle'},
   {id: 'name', s: 6.05, e: 9.6, bed: 'jungle'},
   {id: 'island', s: 9.6, e: 13.2, bed: 'sea'},
   {id: 'orders', s: 13.2, e: 18.65, bed: 'sea'},

@@ -44,10 +44,10 @@ export class Gfx {
     const nf = new THREE.Vector2(this.cam.near, this.cam.far), px = new THREE.Vector2(1 / this.w, 1 / this.h);
     // haze + contour ink, needs world position
     this.air = pass(`${D} uniform sampler2D tC; uniform vec2 px; uniform mat4 uIP,uIV; uniform vec3 uCam,uSun,uHaze,uHazeS; uniform float uDen,uHt,uInk;
-      void main(){ vec3 c=texture2D(tC,vUv).rgb; float d=lin(vUv);
+      void main(){ vec4 c4=texture2D(tC,vUv); vec3 c=c4.rgb; float d=lin(vUv);
         vec2 o=px*1.35; float a=lin(vUv+vec2(o.x,0.)),b=lin(vUv-vec2(o.x,0.)),e=lin(vUv+vec2(0.,o.y)),f=lin(vUv-vec2(0.,o.y));
         float lap=max(0.,max(max(a,b),max(e,f))-d)/d; float crv=abs(a+b+e+f-4.*d)/d;
-        float k=smoothstep(.035,.11,lap)*.95+smoothstep(.012,.05,crv)*.35; k*=smoothstep(26.,5.,d)*uInk;
+        float k=smoothstep(.035,.11,lap)*.95+smoothstep(.012,.05,crv)*.35; k*=smoothstep(26.,5.,d)*uInk*clamp(c4.a,0.,1.); // smoke lowers alpha, so outlines fade behind it
         c=mix(c,vec3(.055,.028,.05),clamp(k,0.,.92));
         vec4 v=uIP*vec4(vUv*2.-1.,.5,1.); vec3 rd=normalize((uIV*vec4(normalize(v.xyz/v.w),0.)).xyz); vec3 fw=normalize((uIV*vec4(0.,0.,-1.,0.)).xyz); float t=d/max(.05,dot(rd,fw)); float sky=step(390.,d);
         vec3 p=uCam+rd*t; float hy=max(0.,(uCam.y+p.y)*.5); float dn=1.-exp(-t*uDen*exp(-hy*uHt)); dn=mix(dn,dn*.35,sky);

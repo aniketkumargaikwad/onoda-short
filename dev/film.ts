@@ -1,8 +1,9 @@
 import {Gfx} from '../src/world/gfx';
 import * as S1 from '../src/film/s01';
+import * as S0 from '../src/film/s00';
 import * as S2 from '../src/film/s02';
 import * as S8 from '../src/film/s08';
-const all: Record<string, any> = {...S1, ...S2, ...S8};
+const all: Record<string, any> = {...S1, ...S0, ...S2, ...S8};
 const q = new URLSearchParams(location.search), sc = +(q.get('scale') ?? 0.5);
 const c = document.createElement('canvas'); c.style.cssText = `width:${1080 * sc}px;height:${1920 * sc}px;display:block`; document.body.append(c);
 (async () => {
