@@ -36,7 +36,7 @@ const groups: Grp[] = (() => {
   return out;
 })();
 
-const clean = (s: string) => s.replace(/\.\.\.$/, '...').replace(/[.,]$/, '');
+const clean = (s: string) => (s.endsWith('...') ? s : s.replace(/[.,]$/, ''));
 
 // House style: bold white, dark outline, 1-2 words, synced to the voice. Centre at y ~1184 so it
 // stays inside the Instagram/YouTube safe zone (x 65-960, y 269-1248).
