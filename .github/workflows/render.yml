@@ -1,0 +1,54 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      chunks: {description: 'parallel machines (max 20)', default: '20'}
+      from: {description: 'first frame', default: '0'}
+      to: {description: 'last frame', default: '2225'}
+      scale: {description: '1 = 1080x1920, 0.5 = quick draft', default: '1'}
+permissions: {contents: read}
+concurrency: {group: render, cancel-in-progress: true}
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs: {matrix: '${{ steps.m.outputs.matrix }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - uses: actions/cache@v4
+        with: {path: public/assets, key: "assets-${{ hashFiles('tools/assets.json', 'tools/fetch_assets.mjs') }}"}
+      - run: node tools/fetch_assets.mjs
+      - id: m
+        env: {N: '${{ inputs.chunks }}', A: '${{ inputs.from }}', B: '${{ inputs.to }}'}
+        run: node -e "const n=Math.min(20,Math.max(1,+process.env.N)),a=+process.env.A,b=+process.env.B,t=b-a+1;const r=[...Array(n)].map((_,i)=>({id:String(i).padStart(2,'0'),range:(a+Math.floor(i*t/n))+'-'+(a+Math.floor((i+1)*t/n)-1)}));console.log('matrix='+JSON.stringify({include:r}))" >> "$GITHUB_OUTPUT"
+  frames:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy: {fail-fast: false, matrix: '${{ fromJson(needs.plan.outputs.matrix) }}'}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22, cache: npm}
+      - uses: actions/cache/restore@v4
+        with: {path: public/assets, key: "assets-${{ hashFiles('tools/assets.json', 'tools/fetch_assets.mjs') }}", fail-on-cache-miss: true}
+      - run: npm ci --no-audit --no-fund
+      - run: npx remotion browser ensure
+      - name: render ${{ matrix.range }}
+        env: {R: '${{ matrix.range }}', S: '${{ inputs.scale }}', ID: '${{ matrix.id }}'}
+        run: npx remotion render src/index.ts Onoda "out/seg_$ID.mp4" --frames="$R" --scale="$S" --gl=swangle --concurrency=1 --muted --codec=h264 --crf=12 --jpeg-quality=96 --timeout=900000 --log=info
+      - uses: actions/upload-artifact@v4
+        with: {name: 'seg_${{ matrix.id }}', path: 'out/seg_*.mp4', retention-days: 3, compression-level: 0}
+  join:
+    needs: frames
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'seg_*', path: seg, merge-multiple: true}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - env: {A: '${{ inputs.from }}'}
+        run: bash tools/finish.sh seg out/onoda.mp4 "$A"
+      - uses: actions/upload-artifact@v4
+        with: {name: onoda-video, path: out/onoda.mp4, retention-days: 30, compression-level: 0}

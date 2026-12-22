@@ -1,0 +1,1914 @@
+[
+ {
+  "text": "Duniya",
+  "s": 0.0,
+  "e": 0.38,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ki",
+  "s": 0.38,
+  "e": 0.52,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "sabse",
+  "s": 0.52,
+  "e": 0.88,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "badi",
+  "s": 0.88,
+  "e": 1.08,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "war",
+  "s": 1.08,
+  "e": 1.32,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "khatam",
+  "s": 1.32,
+  "e": 1.515,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ho",
+  "s": 1.515,
+  "e": 1.58,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "chuki",
+  "s": 1.58,
+  "e": 1.94,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "thi...",
+  "s": 1.94,
+  "e": 2.140875,
+  "line": 0,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "lekin",
+  "s": 2.607,
+  "e": 2.88,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ek",
+  "s": 2.88,
+  "e": 2.98,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "soldier",
+  "s": 2.98,
+  "e": 3.46,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "agle",
+  "s": 3.46,
+  "e": 3.82,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "29",
+  "s": 3.82,
+  "e": 4.22,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "saal",
+  "s": 4.22,
+  "e": 4.5,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tak",
+  "s": 4.5,
+  "e": 4.72,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "jungle",
+  "s": 4.72,
+  "e": 5.08,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mein",
+  "s": 5.08,
+  "e": 5.2,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ladta",
+  "s": 5.2,
+  "e": 5.48,
+  "line": 0,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "raha.",
+  "s": 5.48,
+  "e": 5.679,
+  "line": 0,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Naam",
+  "s": 6.134,
+  "e": 6.42,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tha",
+  "s": 6.42,
+  "e": 6.6,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Hiroo",
+  "s": 6.6,
+  "e": 6.94,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Onoda.",
+  "s": 6.94,
+  "e": 7.326,
+  "line": 1,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Japan",
+  "s": 7.85,
+  "e": 8.18,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ki",
+  "s": 8.18,
+  "e": 8.32,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "army",
+  "s": 8.32,
+  "e": 8.64,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ka",
+  "s": 8.64,
+  "e": 8.8,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ek",
+  "s": 8.8,
+  "e": 8.92,
+  "line": 1,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "officer.",
+  "s": 8.92,
+  "e": 9.281854,
+  "line": 1,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Use",
+  "s": 9.681,
+  "e": 9.88,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Philippines",
+  "s": 9.88,
+  "e": 10.42,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ke",
+  "s": 10.4,
+  "e": 10.52,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ek",
+  "s": 10.52,
+  "e": 10.64,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "chhote",
+  "s": 10.64,
+  "e": 10.94,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "se",
+  "s": 10.94,
+  "e": 11.08,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "island,",
+  "s": 11.08,
+  "e": 11.46,
+  "line": 2,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "Lubang,",
+  "s": 11.784,
+  "e": 12.2,
+  "line": 2,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "par",
+  "s": 12.2,
+  "e": 12.36,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "bheja",
+  "s": 12.36,
+  "e": 12.845625,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gaya.",
+  "s": 12.846,
+  "e": 13.28,
+  "line": 2,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Order",
+  "s": 13.28,
+  "e": 13.56,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "saaf",
+  "s": 13.56,
+  "e": 13.82,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tha.",
+  "s": 13.82,
+  "e": 14.04,
+  "line": 2,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Surrender",
+  "s": 14.5,
+  "e": 14.88,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "nahi",
+  "s": 14.88,
+  "e": 15.08,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "karna",
+  "s": 15.08,
+  "e": 15.4,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "hai,",
+  "s": 15.4,
+  "e": 15.551375,
+  "line": 2,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "aur",
+  "s": 15.796,
+  "e": 15.9,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "jaan",
+  "s": 15.9,
+  "e": 16.18,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "bhi",
+  "s": 16.18,
+  "e": 16.3,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "nahi",
+  "s": 16.3,
+  "e": 16.46,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "deni",
+  "s": 16.46,
+  "e": 16.7,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "hai.",
+  "s": 16.7,
+  "e": 16.763521,
+  "line": 2,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Hum",
+  "s": 17.111,
+  "e": 17.24,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tumhe",
+  "s": 17.24,
+  "e": 17.44,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "lene",
+  "s": 17.44,
+  "e": 17.7,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "wapas",
+  "s": 17.7,
+  "e": 18.02,
+  "line": 2,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "aayenge.",
+  "s": 18.02,
+  "e": 18.277833,
+  "line": 2,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Kuch",
+  "s": 18.761,
+  "e": 18.92,
+  "line": 3,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "hi",
+  "s": 18.92,
+  "e": 19.0,
+  "line": 3,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mahino",
+  "s": 19.0,
+  "e": 19.34,
+  "line": 3,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "baad,",
+  "s": 19.34,
+  "e": 19.56,
+  "line": 3,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "Japan",
+  "s": 19.56,
+  "e": 19.96,
+  "line": 3,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ne",
+  "s": 19.96,
+  "e": 20.1,
+  "line": 3,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "surrender",
+  "s": 20.1,
+  "e": 20.48,
+  "line": 3,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "kar",
+  "s": 20.48,
+  "e": 20.66,
+  "line": 3,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "diya.",
+  "s": 20.66,
+  "e": 20.88,
+  "line": 3,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Aasmaan",
+  "s": 21.35,
+  "e": 21.78,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "se",
+  "s": 21.78,
+  "e": 21.92,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "parche",
+  "s": 21.92,
+  "e": 22.24,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "giraaye",
+  "s": 22.24,
+  "e": 22.713,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gaye.",
+  "s": 22.713,
+  "e": 23.211,
+  "line": 4,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "War",
+  "s": 23.211,
+  "e": 23.44,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "khatam",
+  "s": 23.44,
+  "e": 23.635,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ho",
+  "s": 23.635,
+  "e": 23.7,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "chuki",
+  "s": 23.7,
+  "e": 24.06,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "hai.",
+  "s": 24.06,
+  "e": 24.196021,
+  "line": 4,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Onoda",
+  "s": 24.681,
+  "e": 24.96,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ne",
+  "s": 24.96,
+  "e": 25.1,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "padha...",
+  "s": 25.1,
+  "e": 25.36,
+  "line": 4,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "aur",
+  "s": 25.748,
+  "e": 25.88,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "maana",
+  "s": 25.88,
+  "e": 26.18,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "hi",
+  "s": 26.18,
+  "e": 26.3,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "nahi.",
+  "s": 26.3,
+  "e": 26.461,
+  "line": 4,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Use",
+  "s": 26.919,
+  "e": 27.1,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "laga",
+  "s": 27.1,
+  "e": 27.3,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ye",
+  "s": 27.3,
+  "e": 27.4,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "dushman",
+  "s": 27.4,
+  "e": 27.76,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ki",
+  "s": 27.76,
+  "e": 27.9,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "chaal",
+  "s": 27.9,
+  "e": 28.18,
+  "line": 4,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "hai.",
+  "s": 28.18,
+  "e": 28.283875,
+  "line": 4,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Phir",
+  "s": 28.715,
+  "e": 28.86,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "uske",
+  "s": 28.86,
+  "e": 29.06,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gharwalon",
+  "s": 29.06,
+  "e": 29.52,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ki",
+  "s": 29.52,
+  "e": 29.64,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "chitthiyan",
+  "s": 29.64,
+  "e": 30.02,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "aur",
+  "s": 30.02,
+  "e": 30.16,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "photos",
+  "s": 30.16,
+  "e": 30.52,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "girayi",
+  "s": 30.52,
+  "e": 30.960646,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gayin.",
+  "s": 30.961,
+  "e": 31.287,
+  "line": 5,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Use",
+  "s": 31.287,
+  "e": 31.48,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "wo",
+  "s": 31.48,
+  "e": 31.64,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "bhi",
+  "s": 31.64,
+  "e": 31.78,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "fake",
+  "s": 31.78,
+  "e": 32.02,
+  "line": 5,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "lagin.",
+  "s": 32.02,
+  "e": 32.286667,
+  "line": 5,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Saal",
+  "s": 32.649,
+  "e": 32.94,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "beette",
+  "s": 32.94,
+  "e": 33.16,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gaye.",
+  "s": 33.3,
+  "e": 33.44,
+  "line": 6,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Uske",
+  "s": 33.933,
+  "e": 34.16,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "3",
+  "s": 34.16,
+  "e": 34.44,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "saathi",
+  "s": 34.44,
+  "e": 34.76,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "the.",
+  "s": 34.76,
+  "e": 34.9,
+  "line": 6,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Ek",
+  "s": 35.377,
+  "e": 35.54,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ne",
+  "s": 35.54,
+  "e": 35.68,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "surrender",
+  "s": 35.68,
+  "e": 36.06,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "kar",
+  "s": 36.06,
+  "e": 36.24,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "diya.",
+  "s": 36.24,
+  "e": 36.459,
+  "line": 6,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Ek",
+  "s": 36.855,
+  "e": 37.04,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "maara",
+  "s": 37.04,
+  "e": 37.534,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gaya.",
+  "s": 37.534,
+  "e": 37.923,
+  "line": 6,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Phir",
+  "s": 37.923,
+  "e": 38.06,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "aakhiri",
+  "s": 38.06,
+  "e": 38.36,
+  "line": 6,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "bhi.",
+  "s": 38.36,
+  "e": 38.535,
+  "line": 6,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Onoda",
+  "s": 38.865,
+  "e": 39.18,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "akela",
+  "s": 39.18,
+  "e": 39.54,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "reh",
+  "s": 39.54,
+  "e": 39.93,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gaya,",
+  "s": 39.93,
+  "e": 40.125,
+  "line": 7,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "phir",
+  "s": 40.125,
+  "e": 40.26,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "bhi",
+  "s": 40.26,
+  "e": 40.38,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ladta",
+  "s": 40.38,
+  "e": 40.7,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "raha.",
+  "s": 40.7,
+  "e": 40.883958,
+  "line": 7,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "In",
+  "s": 41.357,
+  "e": 41.5,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "saalon",
+  "s": 41.5,
+  "e": 41.84,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mein",
+  "s": 41.84,
+  "e": 42.0,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "uski",
+  "s": 42.0,
+  "e": 42.22,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "raids",
+  "s": 42.22,
+  "e": 42.5,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mein",
+  "s": 42.5,
+  "e": 42.64,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "kareeb",
+  "s": 42.64,
+  "e": 42.9,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "30",
+  "s": 42.9,
+  "e": 43.28,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "local",
+  "s": 43.28,
+  "e": 43.6,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "logon",
+  "s": 43.6,
+  "e": 43.9,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ki",
+  "s": 43.9,
+  "e": 43.98,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "jaan",
+  "s": 43.98,
+  "e": 44.1,
+  "line": 7,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gayi.",
+  "s": 44.1,
+  "e": 44.38,
+  "line": 7,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Phir",
+  "s": 44.83,
+  "e": 44.96,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ek",
+  "s": 44.96,
+  "e": 45.12,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "din",
+  "s": 45.12,
+  "e": 45.3,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "jungle",
+  "s": 45.3,
+  "e": 45.62,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mein",
+  "s": 45.62,
+  "e": 45.78,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ek",
+  "s": 45.78,
+  "e": 45.86,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Japanese",
+  "s": 45.86,
+  "e": 46.28,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "naujawan",
+  "s": 46.28,
+  "e": 46.7,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "pahuncha.",
+  "s": 46.7,
+  "e": 47.08,
+  "line": 8,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Norio",
+  "s": 47.548,
+  "e": 47.88,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Suzuki.",
+  "s": 47.88,
+  "e": 48.31,
+  "line": 8,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Uski",
+  "s": 48.669,
+  "e": 48.92,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "list",
+  "s": 48.92,
+  "e": 49.16,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mein",
+  "s": 49.16,
+  "e": 49.38,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "3",
+  "s": 49.38,
+  "e": 49.58,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "cheezein",
+  "s": 49.58,
+  "e": 49.84,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "thin.",
+  "s": 49.84,
+  "e": 50.034,
+  "line": 8,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Onoda,",
+  "s": 50.393,
+  "e": 50.76,
+  "line": 8,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "ek",
+  "s": 51.063,
+  "e": 51.24,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "panda...",
+  "s": 51.24,
+  "e": 51.642,
+  "line": 8,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "aur",
+  "s": 52.051,
+  "e": 52.18,
+  "line": 8,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Yeti.",
+  "s": 52.18,
+  "e": 52.493,
+  "line": 8,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Use",
+  "s": 52.865,
+  "e": 53.02,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Onoda",
+  "s": 53.02,
+  "e": 53.36,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mil",
+  "s": 53.36,
+  "e": 53.5,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "gaya.",
+  "s": 53.5,
+  "e": 53.723583,
+  "line": 9,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Lekin",
+  "s": 54.118,
+  "e": 54.36,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Onoda",
+  "s": 54.36,
+  "e": 54.66,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ne",
+  "s": 54.66,
+  "e": 54.76,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "kaha,",
+  "s": 54.76,
+  "e": 54.98,
+  "line": 9,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "jab",
+  "s": 55.446,
+  "e": 55.58,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tak",
+  "s": 55.58,
+  "e": 55.8,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "mera",
+  "s": 55.8,
+  "e": 55.98,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "commander",
+  "s": 55.98,
+  "e": 56.42,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "order",
+  "s": 56.42,
+  "e": 56.76,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "nahi",
+  "s": 56.76,
+  "e": 56.98,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "dega,",
+  "s": 56.98,
+  "e": 57.28,
+  "line": 9,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "main",
+  "s": 57.524,
+  "e": 57.64,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "surrender",
+  "s": 57.64,
+  "e": 58.02,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "nahi",
+  "s": 58.02,
+  "e": 58.2,
+  "line": 9,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "karunga.",
+  "s": 58.2,
+  "e": 58.567583,
+  "line": 9,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "To",
+  "s": 59.068,
+  "e": 59.14,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "Japan",
+  "s": 59.14,
+  "e": 59.48,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ne",
+  "s": 59.48,
+  "e": 59.6,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "uska",
+  "s": 59.6,
+  "e": 59.82,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "purana",
+  "s": 59.82,
+  "e": 60.18,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "commander",
+  "s": 60.18,
+  "e": 60.58,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "dhoondh",
+  "s": 60.58,
+  "e": 60.82,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "nikaala.",
+  "s": 60.82,
+  "e": 61.16,
+  "line": 10,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Wo",
+  "s": 61.521,
+  "e": 61.581,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "jungle",
+  "s": 61.58,
+  "e": 61.96,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "aaya,",
+  "s": 61.96,
+  "e": 62.18,
+  "line": 10,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "aur",
+  "s": 62.18,
+  "e": 62.322,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "order",
+  "s": 62.322,
+  "e": 62.56,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "padha.",
+  "s": 62.56,
+  "e": 63.0,
+  "line": 10,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Mission",
+  "s": 63.406,
+  "e": 63.68,
+  "line": 10,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "khatam.",
+  "s": 63.68,
+  "e": 64.04,
+  "line": 10,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Onoda",
+  "s": 64.428,
+  "e": 64.7,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ne",
+  "s": 64.7,
+  "e": 64.82,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "apni",
+  "s": 64.82,
+  "e": 65.04,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "rifle",
+  "s": 65.04,
+  "e": 65.4,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "saunp",
+  "s": 65.4,
+  "e": 65.66,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "di,",
+  "s": 65.66,
+  "e": 65.84,
+  "line": 11,
+  "end": false,
+  "pause": true
+ },
+ {
+  "text": "jo",
+  "s": 66.177,
+  "e": 66.32,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "29",
+  "s": 66.32,
+  "e": 66.7,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "saal",
+  "s": 66.7,
+  "e": 66.96,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "baad",
+  "s": 66.96,
+  "e": 67.14,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "bhi",
+  "s": 67.14,
+  "e": 67.26,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "chaalu",
+  "s": 67.26,
+  "e": 67.54,
+  "line": 11,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "thi.",
+  "s": 67.54,
+  "e": 67.72,
+  "line": 11,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "Aur",
+  "s": 68.021,
+  "e": 68.16,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "jis",
+  "s": 68.16,
+  "e": 68.36,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "commander",
+  "s": 68.36,
+  "e": 68.78,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ke",
+  "s": 68.78,
+  "e": 68.92,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "order",
+  "s": 68.92,
+  "e": 69.18,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ka",
+  "s": 69.18,
+  "e": 69.48,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "wo",
+  "s": 69.48,
+  "e": 69.66,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "29",
+  "s": 69.66,
+  "e": 70.06,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "saal",
+  "s": 70.06,
+  "e": 70.3,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "se",
+  "s": 70.3,
+  "e": 70.4,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "intezaar",
+  "s": 70.4,
+  "e": 70.78,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "kar",
+  "s": 70.78,
+  "e": 70.92,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "raha",
+  "s": 70.92,
+  "e": 71.14,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tha...",
+  "s": 71.14,
+  "e": 71.328,
+  "line": 12,
+  "end": true,
+  "pause": true
+ },
+ {
+  "text": "wo",
+  "s": 71.711,
+  "e": 71.82,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tab",
+  "s": 71.82,
+  "e": 72.04,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tak",
+  "s": 72.04,
+  "e": 72.18,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ek",
+  "s": 72.18,
+  "e": 72.38,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "kitaabon",
+  "s": 72.38,
+  "e": 72.76,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "ki",
+  "s": 72.76,
+  "e": 72.86,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "dukaan",
+  "s": 72.86,
+  "e": 73.16,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "chala",
+  "s": 73.16,
+  "e": 73.36,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "raha",
+  "s": 73.36,
+  "e": 73.58,
+  "line": 12,
+  "end": false,
+  "pause": false
+ },
+ {
+  "text": "tha.",
+  "s": 73.58,
+  "e": 73.74,
+  "line": 12,
+  "end": true,
+  "pause": true
+ }
+]

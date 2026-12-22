@@ -1,0 +1,12 @@
+node_modules/
+out/
+versions/
+source/
+public/assets/
+public/voice.wav
+dev/build/
+work/*.wav
+work/__pycache__/
+.env*
+*.log
+.impeccable/

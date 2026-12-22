@@ -1,0 +1,6 @@
+{
+ "models": ["fern_02","anthurium_botany_01","calathea_orbifolia_01","pachira_aquatica_01","shrub_02","shrub_03","shrub_04","shrub_sorrel_01","weed_plant_02","nettle_plant","rock_07","rock_09","rock_moss_set_01","rock_moss_set_02","tree_stump_01","dry_branches_medium_01","dead_tree_trunk","root_cluster_01","stone_01","bolt_action_rifle_7_62","wooden_military_crate","old_military_crate","ammo_box","vintage_oil_lamp","wooden_lantern_01","wooden_bookshelf_worn","book_encyclopedia_set_01","vintage_radio_transceiver","WoodenTable_01","barrel_03","wooden_bucket_01","wicker_basket_01","street_lamp_01","hanging_industrial_lamp","mantel_clock_01","planter_pot_clay"],
+ "textures": ["forest_ground_04","forest_leaves_03","brown_mud_leaves_01","palm_bark","palm_tree_bark","japanese_camphor_bark","coast_sand_01","damp_sand","bamboo_wall_02","reed_roof_03","weathered_planks","wood_floor_worn","cobblestone_floor_04","plastered_wall_02","rock_face_03","raw_plank_wall"],
+ "tex2k": ["forest_ground_04","coast_sand_01","brown_mud_leaves_01","wood_floor_worn","cobblestone_floor_04"],
+ "hdris": ["qwantani_late_afternoon_puresky","qwantani_moonrise_puresky","qwantani_sunset_puresky","kloofendal_48d_partly_cloudy_puresky"]
+}

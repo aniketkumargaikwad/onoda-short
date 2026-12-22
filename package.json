@@ -1,0 +1,21 @@
+{
+  "name": "onoda-short",
+  "private": true,
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts Onoda out/onoda_video.mp4"
+  },
+  "dependencies": {
+    "remotion": "4.0.550",
+    "@remotion/cli": "4.0.550",
+    "three": "0.187.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/three": "^0.180.0",
+    "typescript": "^5.6.0",
+    "esbuild": "0.28.1"
+  }
+}
