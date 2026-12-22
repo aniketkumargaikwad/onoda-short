@@ -1,0 +1,20 @@
+name: join
+# joins the pieces of an earlier render again, without re-rendering
+on:
+  workflow_dispatch:
+    inputs:
+      run: {description: 'id of the render run', required: true}
+      from: {description: 'first frame of that render', default: '0'}
+permissions: {contents: read, actions: read}
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: 'seg_*', path: seg, merge-multiple: true, run-id: '${{ inputs.run }}', github-token: '${{ github.token }}'}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - env: {A: '${{ inputs.from }}'}
+        run: bash tools/finish.sh seg out/onoda.mp4 "$A"
+      - uses: actions/upload-artifact@v4
+        with: {name: onoda-video, path: out/onoda.mp4, retention-days: 30, compression-level: 0}
