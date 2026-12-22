@@ -2,7 +2,7 @@ name: render
 on:
   workflow_dispatch:
     inputs:
-      chunks: {description: 'parallel machines (max 20)', default: '20'}
+      chunks: {description: 'pieces (20 run at once)', default: '40'}
       from: {description: 'first frame', default: '0'}
       to: {description: 'last frame', default: '2225'}
       scale: {description: '1 = 1080x1920, 0.5 = quick draft', default: '1'}
@@ -21,7 +21,7 @@ jobs:
       - run: node tools/fetch_assets.mjs
       - id: m
         env: {N: '${{ inputs.chunks }}', A: '${{ inputs.from }}', B: '${{ inputs.to }}'}
-        run: node -e "const n=Math.min(20,Math.max(1,+process.env.N)),a=+process.env.A,b=+process.env.B,t=b-a+1;const r=[...Array(n)].map((_,i)=>({id:String(i).padStart(2,'0'),range:(a+Math.floor(i*t/n))+'-'+(a+Math.floor((i+1)*t/n)-1)}));console.log('matrix='+JSON.stringify({include:r}))" >> "$GITHUB_OUTPUT"
+        run: node -e "const n=Math.min(60,Math.max(1,+process.env.N)),a=+process.env.A,b=+process.env.B,t=b-a+1;const r=[...Array(n)].map((_,i)=>({id:String(i).padStart(2,'0'),range:(a+Math.floor(i*t/n))+'-'+(a+Math.floor((i+1)*t/n)-1)}));console.log('matrix='+JSON.stringify({include:r}))" >> "$GITHUB_OUTPUT"
   frames:
     needs: plan
     runs-on: ubuntu-latest

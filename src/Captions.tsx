@@ -1,12 +1,12 @@
 import React from 'react';
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import words from './data/words.json';
-import {FPS} from './timeline';
+import {CUTS, FPS} from './timeline';
 
 type Wd = {text: string; s: number; e: number; end: boolean; pause: boolean};
 const W = words as Wd[];
 
-// Group 1-3 words: break after punctuation, a pause > 0.25 s, or ~15 characters.
+// Group 1-2 words: break after punctuation, a pause > 0.25 s, or ~15 characters.
 type Grp = {words: Wd[]; s: number; e: number};
 const groups: Grp[] = (() => {
   const out: Grp[] = [];
@@ -21,7 +21,7 @@ const groups: Grp[] = (() => {
     const chars = cur.map((x) => x.text).join(' ').length;
     const gap = next ? next.s - w.e : 9;
     const nextLen = next ? next.text.length : 0;
-    if (w.pause || gap > 0.25 || cur.length >= 3 || chars + nextLen + 1 > 15) flush();
+    if (w.pause || gap > 0.25 || cur.length >= 2 || chars + nextLen + 1 > 15) flush();
   });
   flush();
   // each group stays up until the next one starts (or 0.35 s after its last word)
@@ -29,13 +29,16 @@ const groups: Grp[] = (() => {
     const n = out[i + 1];
     g.e = n ? Math.min(n.s, Math.max(g.e + 0.35, g.e)) : g.e + 0.4;
     if (n && n.s - g.e < 0.3) g.e = n.s;
+    // never hang over into the next shot
+    const cut = CUTS.find((c) => c.s > g.s + 0.05 && c.s < g.e);
+    if (cut && g.words[g.words.length - 1].e <= cut.s + 0.02) g.e = cut.s;
   });
   return out;
 })();
 
 const clean = (s: string) => s.replace(/\.\.\.$/, '...').replace(/[.,]$/, '');
 
-// House style: bold white, dark outline, 1-3 words, word-synced. Centre at y ~1150 so it
+// House style: bold white, dark outline, 1-2 words, synced to the voice. Centre at y ~1184 so it
 // stays inside the Instagram/YouTube safe zone (x 65-960, y 269-1248).
 export const Captions = () => {
   const t = useCurrentFrame() / FPS;
@@ -47,20 +50,19 @@ export const Captions = () => {
     <AbsoluteFill style={{pointerEvents: 'none'}}>
       <div
         style={{
-          position: 'absolute', left: 65, width: 895, top: 1100, height: 120,
+          position: 'absolute', left: 65, width: 895, top: 1124, height: 120,
           display: 'flex', alignItems: 'center', justifyContent: 'center',
           transform: `scale(${sc})`, transformOrigin: '50% 50%',
         }}
       >
         <div style={{display: 'flex', gap: 22, flexWrap: 'nowrap'}}>
           {g.words.map((w, i) => {
-            const active = t >= w.s - 0.02;
             return (
               <span
                 key={i}
                 style={{
                   fontFamily: 'Montserrat', fontWeight: 900, fontSize: 82, lineHeight: 1,
-                  color: '#ffffff', opacity: active ? 1 : 0.0,
+                  color: '#ffffff', 
                   WebkitTextStroke: '14px #1f1712', paintOrder: 'stroke fill',
                   textShadow: '0 7px 0 #1f1712',
                   letterSpacing: 0.5,
