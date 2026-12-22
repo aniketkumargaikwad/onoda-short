@@ -1,4 +1,4 @@
-import React, {useCallback, useEffect, useRef, useState} from 'react';
+import React, {useCallback, useLayoutEffect, useRef, useState} from 'react';
 import {AbsoluteFill, Audio, cancelRender, continueRender, delayRender, staticFile, useCurrentFrame} from 'remotion';
 import {CUTS, DURATION, FPS} from './timeline';
 import {Captions} from './Captions';
@@ -16,7 +16,8 @@ const Film = () => {
     if (cur.current?.id !== id) { const old = cur.current; cur.current = {id, s: (async () => { if (old) (await old.s).w.dispose(); return SCENES[id](gfx.current!); })()}; }
     return cur.current!.s;
   }, []);
-  useEffect(() => {
+  // layout effect: the hold must exist before the frame can be captured, or a slow machine grabs the old picture
+  useLayoutEffect(() => {
     const h = delayRender(`frame ${frame}`, {timeoutInMilliseconds: 900000});
     const t = frame / FPS, cut = [...CUTS].reverse().find((c) => frame >= Math.round(c.s * FPS))!;
     get(cut.id).then((s) => { draw(gfx.current!, s, t); if (first.current) { first.current = false; continueRender(boot); } continueRender(h); }).catch((e) => cancelRender(e));

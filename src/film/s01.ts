@@ -39,11 +39,11 @@ export const hook = async (g: Gfx) => {
   w.prop('dead_tree_trunk', [0.15, h(0, 0.55) - 0.05, 0.55], {size: 0.44, r: [0, 0.06, 0], tint: '#d8b090'});
   w.palms([{x: 1.75, z: -1.0, s: 0.72}], 5.6); w.bigLeaves([{x: -1.75, z: 0.9, s: 0.8, r: 1}, {x: 1.75, z: 1.2, s: 0.7, r: 4}], 'broad', 0.95, 7); w.scatter('fern_02', [{x: -1.05, z: 1.15, s: 1}, {x: 1.15, z: 1.0, s: 0.95, r: 2}, {x: 0.75, z: 1.45, s: 0.7, r: 4}], {sway: 0.16, variants: true, size: 0.6, tint: '#e8f0a8'});
   w.motes(150, [[-3.5, 0.1, -6], [3.5, 4, 3.5]]); w.leafFall(16, [[-3, 0, -5], [3, 5, 2.5]]);
-  const nut = w.mesh(new (await import('three')).SphereGeometry(0.13, 18, 14), w.std({color: '#7a5a2c', roughness: 0.55}), [1.2, 4, 0]); const gy = h(0.5, 0.55);
+  const nut = w.mesh(new (await import('three')).SphereGeometry(0.13, 18, 14), w.surface('palm_bark', [2, 1], {tint: '#9a7a58'}), [1.2, 4, 0]); const gy = h(0.5, 0.55);
   w.puff([0.5, gy + 0.32, 0.6], 4.36, {r: 0.55, c: '#d9a878'}); w.on((t) => { const f = cl((t - 3.8) / 0.56), y = 4.4 - 4.3 * f * f, b = t > 4.36 ? Math.abs(Math.sin((t - 4.36) * 7)) * 0.32 * Math.exp(-(t - 4.36) * 3.2) : 0; nut.position.set(0.5 + Math.max(0, t - 4.36) * 0.22 * Math.exp(-(t - 4.36) * 1.5), gy + 0.42 + (t < 4.36 ? y : b), 0.6); nut.rotation.set(t * 5 * Math.exp(-Math.max(0, t - 4.4)), 0, t * 3 * Math.exp(-Math.max(0, t - 4.4))); nut.visible = t > 3.8; });
   await w.ready();
   return {w, at(t: number) {
-    lens(w, path(t, [[0, 0.9, 2.7, 7.6, -0.2, 2.1, -4, 40, 7.4], [1.7, 0.45, 1.75, 5.4, -0.05, 1.35, -1.5, 39, 5.3], [3.3, 0.05, 1.12, 3.35, 0, 1.12, 0, 38, 3.3], [4.4, 0.1, 1.1, 3.1, 0.12, 1.1, 0, 38, 3.05], [6.05, 0.42, 1.12, 2.55, 0.06, 1.18, 0, 38, 2.55]]), t, shakeAt(t, 4.36, 0.03));
+    lens(w, path(t, [[0, 0.9, 2.5, 7.4, -0.15, 1.15, -4, 40, 7.2], [1.7, 0.45, 1.65, 5.2, -0.05, 0.95, -1.5, 39, 5.1], [3.3, 0.05, 1.12, 3.5, 0, 0.95, 0, 38, 3.4], [4.4, 0.1, 1.1, 3.3, 0.12, 0.92, 0, 38, 3.2], [6.05, 0.42, 1.12, 2.8, 0.06, 0.98, 0, 38, 2.75]]), t, shakeAt(t, 4.36, 0.03));
     const scared = t > 4.36, dart = Math.sin(t * 2.1) > 0 ? 0.55 : -0.55;
     const p = seq<any>(t, [[0, {turn: -0.35, crouch: 0.62, hl: [30, -40], hr: [-22, -34], brow: [0, 0.4], headY: 0}], [2.3, {turn: 0.4, crouch: 0.62, hl: [30, -40], hr: [-22, -34], brow: [0, 0.45], headY: 0}], [3.55, {turn: -0.3, crouch: 0.62, hl: [30, -40], hr: [-22, -34], brow: [0.1, 0.4], headY: 0}], [4.4, {turn: 0.75, crouch: 0.42, hl: [32, -34], hr: [-20, -30], brow: [0.9, 0.1], headY: 7}], [5.2, {turn: 0.7, crouch: 0.55, hl: [32, -34], hr: [-20, -30], brow: [0, 0.55], headY: 0}]], 0.24);
     const aim = ramp(t, 4.4, 4.62, back);
